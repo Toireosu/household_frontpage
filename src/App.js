@@ -1,23 +1,20 @@
 import logo from './logo.svg';
 import './App.css';
+import WinBox from "./components/WinBox.js";
+import WinButton from "./components/WinButton.js";
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <div className="App-header">
+        <WinBox style={{width: 500, height: 500}}>
+          A little box.
+        </WinBox>
+        <WinBox title="WITH A TITLE">
+          Another one. Lorum ipsum dofus lol.
+        </WinBox>
+        <WinButton>Click me!</WinButton>
+      </div>
     </div>
   );
 }

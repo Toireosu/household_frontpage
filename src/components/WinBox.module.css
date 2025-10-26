@@ -1,0 +1,25 @@
+
+
+.WinBox {
+    background-color: var(--color-foreground);
+    border: calc(0.2rem) var(--color-foreground-lighter) solid;
+    border-bottom-color: var(--color-foreground-darker);
+    border-right-color: var(--color-foreground-darker);
+    padding: 4px;
+    display: inline-block;
+}
+
+.WinBoxInner {
+    color: black;
+    padding: 10px;
+}
+
+.WinBoxTitle {
+    color: black;
+    font-weight: bold;
+    padding-bottom: 4px;
+    background-color: var(--color-background);
+    border: calc(0.2rem) var(--color-background-lighter) solid;
+    border-bottom-color: var(--color-background-darker);
+    border-right-color: var(--color-background-darker);
+}

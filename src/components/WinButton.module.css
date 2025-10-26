@@ -1,0 +1,3 @@
+.WinButton:hover {
+    background-color: var(--color-foreground-lighter);
+}

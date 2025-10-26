@@ -1,0 +1,8 @@
+:root {
+    --color-foreground: #c2e5df;
+    --color-foreground-lighter: #e0f3f0;
+    --color-foreground-darker: #93bbb4;
+    --color-background: #ffd1d3;
+    --color-background-lighter: #fce7e8;
+    --color-background-darker: #e0a6a9;
+}
